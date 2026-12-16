@@ -1,20 +1,63 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# Mohamed Aziz Maghraoui
+### Full-Stack Developer · Interactive Web Experiences
+
+A personal portfolio showcasing web development services, selected projects, experience, and contact options.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-7C3AED?style=for-the-badge)](https://medazizmaghraoui.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/mohamed-aziz-maghraoui/portifilio-3D-)
+
 </div>
 
-# Run and deploy your AI Studio app
+## Overview
 
-This contains everything you need to run your app locally.
+A responsive portfolio website with a dark visual interface, animated transitions, creator profile, service offerings, selected work, and contact flows.
 
-View your app in AI Studio: https://ai.studio/apps/20d61530-6162-4b49-888e-45dc765896f8
+## Features
+
+- Animated page loader and hero reveal.
+- About, services, projects, and footer sections.
+- Project detail modal with inquiry action.
+- Contact modal with a preselected service.
+- Motion-based transitions and reusable UI components.
+
+## Tech Stack
+
+- React 19, TypeScript, Vite
+- Motion (motion/react)
+- Tailwind CSS 4, Lucide React
+- Firebase / Firestore configuration and security rules
+
+## Screenshot
+
+![Portfolio interface screenshot](https://raw.githubusercontent.com/mohamed-aziz-maghraoui/portifilio-3D-/main/public/assets/aistudio/Capture_d__cran_2026-10-20_134255_d4949039.png)
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+Requirements: Node.js and npm.
 
+\`\`\`bash
+git clone https://github.com/mohamed-aziz-maghraoui/portifilio-3D-.git
+cd portifilio-3D-
+npm install
+npm run dev
+\`\`\`
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Production build: npm run build
+
+## Structure
+
+\`\`\`text
+src/
+  components/   # Portfolio sections, modals, loader and UI
+  data/         # Profile, services and project content
+  firebase/     # Firebase integration
+  services/
+  utils/
+public/assets/  # Static media and documents
+\`\`\`
+
+## Author
+
+Mohamed Aziz Maghraoui · [Portfolio](https://medazizmaghraoui.netlify.app) · [LinkedIn](https://www.linkedin.com/in/med-aziz-maghraoui) · [GitHub](https://github.com/mohamed-aziz-maghraoui)
