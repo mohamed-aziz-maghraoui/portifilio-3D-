@@ -41,7 +41,7 @@ export const CREATOR_PROFILE = {
   phone: '+216 50 702 369',
   portfolioUrl: 'https://medazizmaghraoui.netlify.app',
   linkedinUrl: 'https://linkedin.com/in/med-aziz-maghraoui',
-  githubUrl: 'https://github.com/virus69maker',
+  githubUrl: 'https://github.com/mohamed-aziz-maghraoui',
   cvPdfUrl: '/assets/aistudio/CV_Mohamed_Aziz_Maghraoui_Fintrix_Link_Avant_Nom_ea8e85ed.pdf',
   portraitUrl: '/assets/aistudio/aziz_hero_head.png',
   education: {
@@ -210,7 +210,7 @@ export const PROJECTS: ProjectItem[] = [
       'Row-Level Security (RLS)',
       'Edge Functions · JWT',
     ],
-    liveUrl: 'https://github.com/virus69maker',
+    liveUrl: 'https://github.com/mohamed-aziz-maghraoui',
     liveLabel: 'View GitHub Profile',
     col1Images: [
       'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85',
